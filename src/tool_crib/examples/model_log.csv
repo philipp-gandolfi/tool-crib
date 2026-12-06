@@ -1,0 +1,17 @@
+action,tool,tool_type,location,condition,minutes,note
+add,EM-12-01,end mill 12 mm,A1,ok,,MODEL
+add,EM-12-02,end mill 12 mm,A1,ok,,MODEL
+add,TW-30-01,torque wrench 30 Nm,B2,ok,,MODEL
+add,BG-20-01,bore gauge 20 mm,C3,ok,,MODEL
+checkout,EM-12-01,end mill 12 mm,,,,job 4711
+search,,bore gauge 20 mm,,,25,not at C3
+purchase,BG-20-02,bore gauge 20 mm,,,,ordered without checking
+count,BG-20-01,bore gauge 20 mm,D4,,,found in a drawer
+return,EM-12-01,end mill 12 mm,A1,,,no inspection noted
+checkout,TW-30-01,torque wrench 30 Nm,,,,job 4712
+search,,drill 8.5 mm,,,10,none in the crib
+reconcile,,drill 8.5 mm,,,,record checked: none
+approve,,drill 8.5 mm,,,,shop manager
+purchase,DR-85-01,drill 8.5 mm,,,,
+count,SP-08-01,spare tap M8,E5,,,not in the record
+search,,bore gauge 20 mm,,,15,
